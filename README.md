@@ -6,7 +6,7 @@ Educify is a comprehensive Learning Management System (LMS) designed to facilita
 
 -   **User Roles & Authentication**:
     -   Secure authentication system.
-    -   Distinct roles: **Student**, **Instructor**, and **Admin**.
+    -   Distinct roles: **Student**, **Instructor**, and **Admin**
 -   **Course Management**:
     -   Instructors can **create, edit, and publish courses**.
     -   Support for rich media content including **video modules, documents, and text lessons**.
