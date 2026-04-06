@@ -1,5 +1,7 @@
 'use client'
 
+export const dynamic = 'force-dynamic'
+
 import { useState, useEffect } from 'react'
 import { Upload, Plus, X, FileVideo, FileText, CheckCircle, ArrowLeft, AlertCircle, Loader2 } from 'lucide-react'
 import { PageLayout } from '@/components/page-layout'
