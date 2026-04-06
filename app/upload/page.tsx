@@ -2,7 +2,7 @@
 
 export const dynamic = 'force-dynamic'
 
-import { useState, useEffect } from 'react'
+import { Suspense, useState, useEffect } from 'react'
 import { Upload, Plus, X, FileVideo, FileText, CheckCircle, ArrowLeft, AlertCircle, Loader2 } from 'lucide-react'
 import { PageLayout } from '@/components/page-layout'
 
@@ -20,7 +20,7 @@ interface Module {
   isUploading?: boolean
 }
 
-export default function UploadCoursePage() {
+function UploadCoursePageInner() {
   const router = useRouter()
   const searchParams = useSearchParams()
   const courseIdToEdit = searchParams.get('edit')
@@ -618,5 +618,13 @@ export default function UploadCoursePage() {
         </form>
       </div>
     </PageLayout>
+  )
+}
+
+export default function UploadCoursePage() {
+  return (
+    <Suspense fallback={<div className="p-6">Loading...</div>}>
+      <UploadCoursePageInner />
+    </Suspense>
   )
 }
